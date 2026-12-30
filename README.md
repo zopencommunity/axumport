@@ -1,4 +1,3 @@
-[![Automatic version updates](https://github.com/zopencommunity/axumport/actions/workflows/bump.yml/badge.svg)](https://github.com/ZOSOpenTools/axumport/actions/workflows/bump.yml)
 
 # axum
 
