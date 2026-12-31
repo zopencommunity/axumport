@@ -1,5 +1,5 @@
 # bump: axum-version /AXUM_VERSION="(.*)"/ https://github.com/tokio-rs/axum.git|*
-AXUM_VERSION="0.8.4"
+AXUM_VERSION="0.12.7"
 
 #
 # --- axum: z/OS Rust crate port (LOP cross-compile + RUNTIME verified) ---
